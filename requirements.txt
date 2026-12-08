@@ -1,0 +1,1 @@
+streamlit>=1.32,<2.0\npandas>=2.0,<3.0\nplotly>=5.18,<7.0\nvaderSentiment>=3.3.2,<4.0\n
